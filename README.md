@@ -26,7 +26,7 @@
 
 ## About Me
 
-I am an Applied AI Engineer worked on 3+ startups, focused on turning LLM workflows into reliable software systems. My work sits at the intersection of agentic AI, backend engineering, tool orchestration, and clean product interfaces.
+I am an Applied AI Engineer worked with 3+ startups, focused on turning LLM workflows into reliable software systems. My work sits at the intersection of agentic AI, backend engineering, tool orchestration, and clean product interfaces.
 
 - Building AI agents, MCP-powered tools, RAG pipelines, and automation systems as an Applied AI Engineer.
 - Strong with Python, TypeScript, FastAPI, Node.js, LangChain, LangGraph, Docker, and AWS.
