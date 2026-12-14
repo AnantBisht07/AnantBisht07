@@ -4,6 +4,25 @@
   <strong>Applied AI Engineer building AI agents, RAG systems, MCP servers, and production-ready backend applications.</strong>
 </p>
 
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnantBisht07&bg_color=0d1117&color=c9d1d9&line=2ea043&point=58a6ff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AnantBisht07&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnantBisht07&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=AnantBisht07&theme=github-dark-blue&hide_border=true" alt="GitHub streak" width="70%" />
+</p>
+
+---
+
+
+
 <p align="center">
   Applied AI Engineer | Agentic AI | RAG | MCP | Backend Systems | AI Product Engineering
 </p>
@@ -111,23 +130,6 @@ I am an Applied AI Engineer worked with 3+ startups, focused on turning LLM work
   <img src="https://img.shields.io/badge/AI%20Observability-0891b2?style=for-the-badge" alt="AI Observability" />
   <img src="https://img.shields.io/badge/Model%20Routing-334155?style=for-the-badge" alt="Model Routing" />
   <img src="https://img.shields.io/badge/Knowledge%20Graphs-7f1d1d?style=for-the-badge" alt="Knowledge Graphs" />
-</p>
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnantBisht07&bg_color=0d1117&color=c9d1d9&line=2ea043&point=58a6ff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnantBisht07&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnantBisht07&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=AnantBisht07&theme=github-dark-blue&hide_border=true" alt="GitHub streak" width="70%" />
 </p>
 
 ---
